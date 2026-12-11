@@ -19,7 +19,7 @@ _Store links (Google Play, F-Droid, App Store) are pending._
 <!-- accuracy:start -->
 <div align="center">
 
-<img src="branding/badges/certification.svg" alt="certified: 0 of 77,661,385 times off the printed minute">
+<img src="branding/badges/certification.svg" alt="certified: 0 of 80,782,023 times off the printed minute">
 
 Prayer times computed with **mihrab-methods**, the authorities’ own methods checked against every time they have published.
 
@@ -27,12 +27,12 @@ Prayer times computed with **mihrab-methods**, the authorities’ own methods ch
 
 | Matches the published timetable of | Times checked | Off the printed minute |
 |---|---:|---:|
-| Islamiska Förbundet (Sweden), and Diyanet’s tables for Sweden | 1,459,236 | **0** |
+| Islamiska Förbundet (Sweden), and Diyanet’s tables for Sweden | 1,861,710 | **0** |
 | Diyanet, Türkiye and worldwide | 71,630,078 | **0** |
-| Morocco’s Ministry of Habous and Islamic Affairs | 94,350 | **0** |
+| Morocco’s Ministry of Habous and Islamic Affairs | 124,668 | **0** |
 | Algeria’s Ministry of Religious Affairs and Wakfs | 101,184 | **0** |
-| Indonesia’s Kemenag | 362,934 | **0** |
-| Türkiye Takvimi (namazvakti.com) | 1,812,768 | **0** |
+| Indonesia’s Kemenag | 449,790 | **0** |
+| Türkiye Takvimi (namazvakti.com) | 3,608,568 | **0** |
 | Spiritual Administration of Muslims of Kazakhstan | 551,880 | **0** |
 | Egyptian General Authority of Survey | 168,630 | **0** |
 | Brunei Ministry of Religious Affairs | 17,064 | **0** |
@@ -47,9 +47,10 @@ Prayer times computed with **mihrab-methods**, the authorities’ own methods ch
 | United Arab Emirates: General Authority of Islamic Affairs, Endowments and Zakat | 179,580 | **0** |
 | Iran: Institute of Geophysics, University of Tehran | 90,520 | **0** |
 | United Kingdom: Wifaqul Ulama (Britain) | 350,400 | **0** |
-| Tunisia: Institut National de la Météorologie | 94,855 | **0** |
+| Tunisia: Institut National de la Météorologie | 142,305 | **0** |
+| Saudi Arabia: the Umm al-Qura calendar (King Abdulaziz City for Science and Technology) | 757,740 | **0** |
 
-<sub>Last checked 17 November 2026. Generated from mihrab-methods’ <code>certification.json</code> by <code>scripts/build-copy.js</code>. صلاتي is independent and not affiliated with any of these authorities.</sub>
+<sub>Last checked 9 December 2026. Generated from mihrab-methods’ <code>certification.json</code> by <code>scripts/build-copy.js</code>. صلاتي is independent and not affiliated with any of these authorities.</sub>
 <!-- accuracy:end -->
 
 ---

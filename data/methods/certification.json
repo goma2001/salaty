@@ -1,21 +1,21 @@
 {
   "sweden": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 108,
     "checks": [
       {
         "tables": "Sweden — Islamiska Förbundet’s tables",
-        "places": 107,
-        "times": 65442,
+        "places": 108,
+        "times": 467916,
         "off": 0,
-        "offWithoutCorrections": 20,
-        "from": "2026-10-11",
-        "to": "2027-12-21",
+        "offWithoutCorrections": 84,
+        "from": "2026-01-01",
+        "to": "2027-12-31",
         "setAside": {
           "misplaced": [],
-          "sourceFaults": 35852,
-          "copiedRows": 710
+          "sourceFaults": 854,
+          "copiedRows": 0
         }
       },
       {
@@ -31,14 +31,14 @@
     "corrections": {
       "from": "2024-01-01",
       "to": "2027-12-31",
-      "entries": 270,
-      "sha256": "173d7145b5ec917882f8ac9890dd1fa5f3143bd714eb540482861bf8a6bac660"
+      "entries": 271,
+      "sha256": "2065826caf4147110a1b481866c35de9289da57b18ad3716785cae3df990cfd3"
     },
     "revision": 1
   },
   "diyanet": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 8318,
     "checks": [
       {
@@ -61,30 +61,30 @@
   },
   "morocco": {
     "certified": true,
-    "checkedAt": "2026-11-19",
+    "checkedAt": "2026-12-19",
     "places": 164,
     "checks": [
       {
         "tables": "Morocco — Habous",
         "places": 164,
-        "times": 94350,
+        "times": 124668,
         "off": 0,
-        "offWithoutCorrections": 108,
+        "offWithoutCorrections": 372,
         "from": "2026-08-27",
-        "to": "2026-11-30"
+        "to": "2026-12-31"
       }
     ],
     "corrections": {
       "from": "2026-08-27",
-      "to": "2026-11-30",
-      "entries": 108,
-      "sha256": "77aceac84e3e28a2fd0eb37fb21107a7782072c9ae806e464cf813d073e173be"
+      "to": "2026-12-31",
+      "entries": 372,
+      "sha256": "3650e860024bbc7a15dbaf750e2a2af5c2ede3d61dc149eddced6f90789595ef"
     },
     "revision": 3
   },
   "algeria": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 68,
     "checks": [
       {
@@ -107,53 +107,53 @@
   },
   "indonesia": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 517,
     "checks": [
       {
         "tables": "Indonesia — Kemenag",
         "places": 517,
-        "times": 362934,
+        "times": 449790,
         "off": 0,
-        "offWithoutCorrections": 234,
+        "offWithoutCorrections": 284,
         "from": "2026-10-07",
-        "to": "2027-01-31"
+        "to": "2027-02-28"
       }
     ],
     "corrections": {
       "from": "2026-10-07",
-      "to": "2027-01-31",
-      "entries": 234,
-      "sha256": "a3f1c30576ddddbfda6cadabe442e1bcf3fb476b018b269d7d4783edd4e39d03"
+      "to": "2027-02-28",
+      "entries": 284,
+      "sha256": "78aafa030117ae7043610b6551cbc3d9115b5cac592ba2e3a54fd1b3dea96197"
     },
     "revision": 2
   },
   "turkiyetakvimi": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 821,
     "checks": [
       {
         "tables": "Türkiye Takvimi — its cities’ years",
         "places": 821,
-        "times": 1812768,
+        "times": 3608568,
         "off": 0,
-        "offWithoutCorrections": 860,
+        "offWithoutCorrections": 1685,
         "from": "2025-12-31",
-        "to": "2027-01-02"
+        "to": "2028-01-02"
       }
     ],
     "corrections": {
       "from": "2025-12-31",
-      "to": "2027-01-02",
-      "entries": 860,
-      "sha256": "edf5bd37ccd06dbcb87300a6c943353adb624a545ff6ea416a8f89715713d7bd"
+      "to": "2028-01-02",
+      "entries": 1685,
+      "sha256": "0303479f7ce7cda62b4b869a08ad379a7e6da088e0c1000107482b7d73463afe"
     },
-    "revision": 1
+    "revision": 2
   },
   "kazakhstan": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 84,
     "checks": [
       {
@@ -176,7 +176,7 @@
   },
   "egypt": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 77,
     "checks": [
       {
@@ -199,7 +199,7 @@
   },
   "brunei": {
     "certified": true,
-    "checkedAt": "2026-11-18",
+    "checkedAt": "2026-12-15",
     "places": 4,
     "checks": [
       {
@@ -222,7 +222,7 @@
   },
   "qatar": {
     "certified": true,
-    "checkedAt": "2026-11-19",
+    "checkedAt": "2026-12-15",
     "places": 1,
     "checks": [
       {
@@ -230,7 +230,7 @@
         "places": 1,
         "times": 1194,
         "off": 0,
-        "offWithoutCorrections": 55,
+        "offWithoutCorrections": 21,
         "from": "2026-06-16",
         "to": "2026-12-31"
       }
@@ -238,14 +238,14 @@
     "corrections": {
       "from": "2026-06-16",
       "to": "2026-12-31",
-      "entries": 55,
-      "sha256": "2327d96e8ce93339e7e801c7904a80ce484d0427a05348876a377c9076966270"
+      "entries": 21,
+      "sha256": "9999b7981af29b4fea780fd0c603955157010e947edd2559c0eb5a6840a100eb"
     },
-    "revision": 1
+    "revision": 3
   },
   "kuwait": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 46,
     "checks": [
       {
@@ -268,7 +268,7 @@
   },
   "jordan": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 17,
     "checks": [
       {
@@ -291,7 +291,7 @@
   },
   "tatarstan": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 44,
     "checks": [
       {
@@ -314,7 +314,7 @@
   },
   "cdum": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 18,
     "checks": [
       {
@@ -337,7 +337,7 @@
   },
   "albania": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 22,
     "checks": [
       {
@@ -360,17 +360,17 @@
   },
   "bulgaria": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 48,
     "checks": [
       {
         "tables": "Bulgaria — the Grand Mufti’s Office’s timetable",
         "places": 48,
-        "times": 105120,
+        "times": 114048,
         "off": 0,
-        "offWithoutCorrections": 2448,
+        "offWithoutCorrections": 2592,
         "from": "2026-01-01",
-        "to": "2026-12-31"
+        "to": "2027-01-31"
       }
     ],
     "corrections": {
@@ -379,11 +379,11 @@
       "entries": 2448,
       "sha256": "2639c48418d7e7539dd2364aaeddd6f87953cbbd7c7f459bdf48d8ba157bfc63"
     },
-    "revision": 1
+    "revision": 2
   },
   "banuri": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 100,
     "checks": [
       {
@@ -406,7 +406,7 @@
   },
   "uae": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 41,
     "checks": [
       {
@@ -429,7 +429,7 @@
   },
   "tehran": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 31,
     "checks": [
       {
@@ -448,11 +448,35 @@
       "entries": 903,
       "sha256": "793c04c2764da229798b4913bc387485fbe9e219a11c86e3d65b8ede8feac1ea"
     },
-    "revision": 1
+    "revision": 1,
+    "extra": {
+      "certified": true,
+      "columns": [
+        "sunset",
+        "midnight"
+      ],
+      "checks": [
+        {
+          "tables": "Iran — the Institute of Geophysics’ sheets — sunset, midnight",
+          "places": 31,
+          "times": 45260,
+          "off": 0,
+          "offWithoutCorrections": 473,
+          "from": "2025-03-21",
+          "to": "2027-03-20"
+        }
+      ],
+      "corrections": {
+        "from": "2025-03-21",
+        "to": "2027-03-20",
+        "entries": 473,
+        "sha256": "b2d1378ee8601e169afe621fcd828003a21f285ed0c6c86a6bb17f5b45f7474f"
+      }
+    }
   },
   "wifaq": {
     "certified": true,
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-15",
     "places": 81,
     "checks": [
       {
@@ -471,29 +495,236 @@
       "entries": 4641,
       "sha256": "f223b540b2cc17936c137e04f7a0efbf211a5ebb7ab41051194801c5243c2c31"
     },
-    "revision": 2
+    "revision": 2,
+    "extra": {
+      "certified": true,
+      "columns": [
+        "asr"
+      ],
+      "checks": [
+        {
+          "tables": "United Kingdom — Wifaqul Ulama’s timetables — asr",
+          "places": 81,
+          "times": 58400,
+          "off": 0,
+          "offWithoutCorrections": 3816,
+          "from": "2026-01-01",
+          "to": "2027-12-31"
+        }
+      ],
+      "corrections": {
+        "from": "2026-01-01",
+        "to": "2027-12-31",
+        "entries": 3816,
+        "sha256": "62ee61094eee9271c10a8c9f2f7c2aa663a9044c20cb5ee00cc88029a33e984a"
+      }
+    }
   },
   "tunisia": {
     "certified": true,
-    "checkedAt": "2026-11-17",
-    "places": 26,
+    "checkedAt": "2026-12-15",
+    "places": 258,
     "checks": [
       {
         "tables": "Tunisia — the Institute’s times",
-        "places": 26,
-        "times": 94855,
+        "places": 258,
+        "times": 984165,
         "off": 0,
-        "offWithoutCorrections": 2156,
+        "offWithoutCorrections": 7097,
         "from": "2025-01-01",
-        "to": "2026-12-31"
+        "to": "2027-12-31"
       }
     ],
     "corrections": {
       "from": "2025-01-01",
-      "to": "2026-12-31",
-      "entries": 2156,
-      "sha256": "451bb6b2913851fd7e6874b00b7ec1b5040d173c19052203ef972ab141b7e73b"
+      "to": "2027-12-31",
+      "entries": 7097,
+      "sha256": "557468b036ff5de0420e499fa5831e8608b556cf66f91d5914ab070761f293a5"
     },
-    "revision": 2
+    "revision": 5
+  },
+  "saudi": {
+    "certified": true,
+    "checkedAt": "2026-12-15",
+    "places": 173,
+    "checks": [
+      {
+        "tables": "Saudi Arabia — the Umm al-Qura calendar’s times",
+        "places": 173,
+        "times": 757740,
+        "off": 0,
+        "offWithoutCorrections": 2552,
+        "from": "2026-01-01",
+        "to": "2027-12-31"
+      }
+    ],
+    "corrections": {
+      "from": "2026-01-01",
+      "to": "2027-12-31",
+      "entries": 2552,
+      "sha256": "b0c3d0e360ecca7fdce92b2599d4dad501e3ce87557489f0d154e413811fd53f"
+    },
+    "revision": 1
+  },
+  "norway": {
+    "certified": true,
+    "checkedAt": "2026-12-19",
+    "places": 358,
+    "checks": [
+      {
+        "tables": "Norway — Islamsk Råd Norge’s times",
+        "places": 358,
+        "times": 1568040,
+        "off": 0,
+        "offWithoutCorrections": 67,
+        "from": "2026-01-01",
+        "to": "2027-12-31"
+      }
+    ],
+    "corrections": {
+      "from": "2026-01-01",
+      "to": "2027-12-31",
+      "entries": 67,
+      "sha256": "ed10d616e19e0841bed4b03135350d3b6c14fd1e690643eb24e1da39ecf716ae"
+    },
+    "revision": 1
+  },
+  "maldives": {
+    "certified": true,
+    "checkedAt": "2026-12-15",
+    "places": 42,
+    "checks": [
+      {
+        "tables": "Maldives — the Ministry of Islamic Affairs’ table",
+        "places": 42,
+        "times": 276144,
+        "off": 0,
+        "offWithoutCorrections": 26295,
+        "from": "2026-01-01",
+        "to": "2028-12-31"
+      }
+    ],
+    "corrections": {
+      "from": "2028-01-01",
+      "to": "2028-12-31",
+      "entries": 8787,
+      "sha256": "840930a61ad0f9bf21469ee465497530dfacee0e2cdddfaf449b24bca4192071"
+    },
+    "revision": 1
+  },
+  "oman": {
+    "certified": true,
+    "checkedAt": "2026-12-15",
+    "places": 86,
+    "checks": [
+      {
+        "tables": "Oman — the Ministry of Endowments and Religious Affairs’ times",
+        "places": 86,
+        "times": 55362,
+        "off": 0,
+        "offWithoutCorrections": 0,
+        "from": "2024-01-01",
+        "to": "2028-12-31"
+      }
+    ],
+    "corrections": {
+      "from": "2024-01-01",
+      "to": "2028-12-31",
+      "entries": 0,
+      "sha256": "bfa4942d73ae5e0e5452e436f9b569257aa7c36d2587d0b7dc64f67f6acb09bc"
+    },
+    "revision": 1
+  },
+  "srilanka": {
+    "certified": true,
+    "checkedAt": "2026-12-15",
+    "places": 13,
+    "checks": [
+      {
+        "tables": "Sri Lanka — the All Ceylon Jamiyyathul Ulama’s table",
+        "places": 13,
+        "times": 85488,
+        "off": 0,
+        "offWithoutCorrections": 10786,
+        "from": "2026-01-01",
+        "to": "2028-12-31"
+      }
+    ],
+    "corrections": {
+      "from": "2028-01-01",
+      "to": "2028-12-31",
+      "entries": 3596,
+      "sha256": "28887582e2e64c584cecede0f650efa92d5ff574bac80e7ad47e4729ba70300e"
+    },
+    "revision": 1,
+    "extra": {
+      "certified": true,
+      "columns": [
+        "asr"
+      ],
+      "checks": [
+        {
+          "tables": "Sri Lanka — the All Ceylon Jamiyyathul Ulama’s table — asr",
+          "places": 13,
+          "times": 14191,
+          "off": 0,
+          "offWithoutCorrections": 1729,
+          "from": "2026-01-01",
+          "to": "2028-12-31"
+        }
+      ],
+      "corrections": {
+        "from": "2028-01-01",
+        "to": "2028-12-31",
+        "entries": 577,
+        "sha256": "c8e2aeb94ba28659de28d350a67aaee1350fab8c42fa6407dd7939cf7da868f6"
+      }
+    }
+  },
+  "iggo": {
+    "certified": true,
+    "checkedAt": "2026-12-15",
+    "places": 9,
+    "checks": [
+      {
+        "tables": "Austria — IGGÖ’s unified prayer times (Diyanet’s tables)",
+        "places": 9,
+        "times": 21348,
+        "off": 0,
+        "offWithoutCorrections": 4,
+        "from": "2023-03-01",
+        "to": "2027-05-31"
+      }
+    ],
+    "corrections": {
+      "from": "2023-03-01",
+      "to": "2027-05-31",
+      "entries": 4,
+      "sha256": "4736e74a866a520acc4a7a4d6d4918f22c4b58b2826a76b4848050cbc6efa01e"
+    },
+    "revision": 1
+  },
+  "mjc": {
+    "certified": true,
+    "checkedAt": "2026-12-15",
+    "places": 1,
+    "checks": [
+      {
+        "tables": "South Africa — the Muslim Judicial Council’s salaah times for Cape Town",
+        "places": 1,
+        "times": 372,
+        "off": 0,
+        "offWithoutCorrections": 30,
+        "from": "2026-10-01",
+        "to": "2026-12-31"
+      }
+    ],
+    "corrections": {
+      "from": "2026-10-01",
+      "to": "2026-12-31",
+      "entries": 30,
+      "sha256": "af5006afcc17e8fef26a37b55c9a1bc717ecf9d73ae75240b346a077bd109cc2"
+    },
+    "revision": 1
   }
 }

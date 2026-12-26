@@ -19,7 +19,7 @@ _Store links (Google Play, F-Droid, App Store) are pending._
 <!-- accuracy:start -->
 <div align="center">
 
-<img src="branding/badges/certification.svg" alt="certified: 0 of 77,661,385 times off the printed minute">
+<img src="branding/badges/certification.svg" alt="certified: 0 of 83,740,865 times off the printed minute">
 
 Prayer times computed with **mihrab-methods**, the authorities’ own methods checked against every time they have published.
 
@@ -27,29 +27,36 @@ Prayer times computed with **mihrab-methods**, the authorities’ own methods ch
 
 | Matches the published timetable of | Times checked | Off the printed minute |
 |---|---:|---:|
-| Islamiska Förbundet (Sweden), and Diyanet’s tables for Sweden | 1,459,236 | **0** |
-| Diyanet, Türkiye and worldwide | 71,630,078 | **0** |
-| Morocco’s Ministry of Habous and Islamic Affairs | 94,350 | **0** |
+| Islamiska Förbundet (Sweden), and Diyanet’s tables for Sweden | 467,916 | **0** |
+| Diyanet, Türkiye and worldwide | 73,023,872 | **0** |
+| Morocco’s Ministry of Habous and Islamic Affairs | 124,668 | **0** |
 | Algeria’s Ministry of Religious Affairs and Wakfs | 101,184 | **0** |
-| Indonesia’s Kemenag | 362,934 | **0** |
-| Türkiye Takvimi (namazvakti.com) | 1,812,768 | **0** |
+| Indonesia’s Kemenag | 449,790 | **0** |
+| Türkiye Takvimi (namazvakti.com) | 3,608,568 | **0** |
 | Spiritual Administration of Muslims of Kazakhstan | 551,880 | **0** |
 | Egyptian General Authority of Survey | 168,630 | **0** |
 | Brunei Ministry of Religious Affairs | 17,064 | **0** |
 | Qatar Calendar House | 1,194 | **0** |
 | Kuwait Ministry of Awqaf and Islamic Affairs | 201,480 | **0** |
 | Jordan Ministry of Awqaf, Islamic Affairs and Holy Places | 37,230 | **0** |
-| Spiritual Administration of Muslims of the Republic of Tatarstan | 96,360 | **0** |
+| Spiritual Administration of Muslims of the Republic of Tatarstan | 192,720 | **0** |
 | Central Spiritual Administration of Muslims of Russia | 39,342 | **0** |
 | Muslim Community of Albania | 48,180 | **0** |
-| Grand Mufti’s Office of Bulgaria | 105,120 | **0** |
+| Grand Mufti’s Office of Bulgaria | 114,048 | **0** |
 | Pakistan: Jamia Uloom-ul-Islamia, Banuri Town, Karachi | 219,000 | **0** |
 | United Arab Emirates: General Authority of Islamic Affairs, Endowments and Zakat | 179,580 | **0** |
 | Iran: Institute of Geophysics, University of Tehran | 90,520 | **0** |
 | United Kingdom: Wifaqul Ulama (Britain) | 350,400 | **0** |
-| Tunisia: Institut National de la Météorologie | 94,855 | **0** |
+| Tunisia: Institut National de la Météorologie | 989,105 | **0** |
+| Saudi Arabia: the Umm al-Qura calendar (King Abdulaziz City for Science and Technology) | 757,740 | **0** |
+| Norway: Islamsk Råd Norge (bonnetid.no) | 1,568,040 | **0** |
+| the Ministry of Islamic Affairs (Maldives) | 276,144 | **0** |
+| Oman: Ministry of Endowments and Religious Affairs | 55,362 | **0** |
+| Sri Lanka: the All Ceylon Jamiyyathul Ulama (ACJU) | 85,488 | **0** |
+| Austria: the Islamische Glaubensgemeinschaft in Österreich (IGGÖ) | 21,348 | **0** |
+| South Africa: the Muslim Judicial Council (MJC) | 372 | **0** |
 
-<sub>Last checked 17 November 2026. Generated from mihrab-methods’ <code>certification.json</code> by <code>scripts/build-copy.js</code>. صلاتي is independent and not affiliated with any of these authorities.</sub>
+<sub>Last checked 25 December 2026. Generated from mihrab-methods’ <code>certification.json</code> by <code>scripts/build-copy.js</code>. صلاتي is independent and not affiliated with any of these authorities.</sub>
 <!-- accuracy:end -->
 
 ---

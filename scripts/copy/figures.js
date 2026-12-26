@@ -14,7 +14,7 @@
  * add it to `npm run certify` (tools/certify.ts), not to type it in.
  */
 
-const AUTHORITY_ORDER = ['sweden', 'diyanet', 'morocco', 'algeria', 'indonesia', 'turkiyetakvimi', 'kazakhstan', 'egypt', 'brunei', 'qatar', 'kuwait', 'jordan', 'tatarstan', 'cdum', 'albania', 'bulgaria', 'banuri', 'uae', 'tehran', 'wifaq', 'tunisia'];
+const AUTHORITY_ORDER = ['sweden', 'diyanet', 'morocco', 'algeria', 'indonesia', 'turkiyetakvimi', 'kazakhstan', 'egypt', 'brunei', 'qatar', 'kuwait', 'jordan', 'tatarstan', 'cdum', 'albania', 'bulgaria', 'banuri', 'uae', 'tehran', 'wifaq', 'tunisia', 'saudi', 'norway', 'maldives', 'oman', 'srilanka', 'iggo', 'mjc'];
 
 /** Who prints the tables each method matches, in words — names, not figures. */
 const AUTHORITY_NAMES = {
@@ -39,6 +39,13 @@ const AUTHORITY_NAMES = {
   tehran: { short: 'Iran (Tehran Institute of Geophysics)', authority: 'Institute of Geophysics, University of Tehran' },
   wifaq: { short: 'United Kingdom (Wifaqul Ulama)', authority: 'Wifaqul Ulama (Britain)' },
   tunisia: { short: 'Tunisia', authority: 'Institut National de la Météorologie' },
+  saudi: { short: 'Saudi Arabia', authority: 'the Umm al-Qura calendar (King Abdulaziz City for Science and Technology)' },
+  norway: { short: 'Norway', authority: 'Islamsk Råd Norge (bonnetid.no)' },
+  maldives: { short: 'Maldives', authority: 'the Ministry of Islamic Affairs (Maldives)' },
+  oman: { short: 'Oman', authority: 'Ministry of Endowments and Religious Affairs' },
+  srilanka: { short: 'Sri Lanka', authority: 'the All Ceylon Jamiyyathul Ulama (ACJU)' },
+  iggo: { short: 'Austria (IGGÖ)', authority: 'the Islamische Glaubensgemeinschaft in Österreich (IGGÖ)' },
+  mjc: { short: 'South Africa (MJC)', authority: 'the Muslim Judicial Council (MJC)' },
 };
 
 class MissingFigure extends Error {

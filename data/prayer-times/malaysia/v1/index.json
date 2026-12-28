@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "builtAt": "2026-12-21T08:54:37.644Z",
+  "builtAt": "2026-12-28T09:50:19.579Z",
   "timezone": "Asia/Kuala_Lumpur",
   "source": "https://www.e-solat.gov.my",
   "serverStatus": "warning",
-  "firstDate": "2026-12-14",
+  "firstDate": "2026-12-21",
   "lastDate": "2026-12-31",
-  "minCoverageDays": 10,
+  "minCoverageDays": 3,
   "deadCities": [],
   "cities": [
     {
